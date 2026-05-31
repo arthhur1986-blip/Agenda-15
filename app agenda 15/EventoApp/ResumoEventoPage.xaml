@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EventoApp.ResumoEventoPage"
+             Title="Resumo do Evento">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label Text="Resumo do Evento" FontAttributes="Bold" FontSize="28" HorizontalOptions="Center" />
+
+            <Label Text="Nome do evento" FontAttributes="Bold" />
+            <Label Text="{Binding Nome}" />
+
+            <Label Text="Data de início" FontAttributes="Bold" />
+            <Label Text="{Binding DataInicioFormatado}" />
+
+            <Label Text="Data de término" FontAttributes="Bold" />
+            <Label Text="{Binding DataTerminoFormatado}" />
+
+            <Label Text="Duração do evento" FontAttributes="Bold" />
+            <Label Text="{Binding DuracaoFormatada}" />
+
+            <Label Text="Número de participantes" FontAttributes="Bold" />
+            <Label Text="{Binding NumeroParticipantes}" />
+
+            <Label Text="Local do evento" FontAttributes="Bold" />
+            <Label Text="{Binding Local}" />
+
+            <Label Text="Custo por participante" FontAttributes="Bold" />
+            <Label Text="{Binding CustoPorParticipanteFormatado}" />
+
+            <Label Text="Custo total do evento" FontAttributes="Bold" />
+            <Label Text="{Binding CustoTotalFormatado}" />
+
+            <Button Text="Voltar" Clicked="OnVoltarClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
